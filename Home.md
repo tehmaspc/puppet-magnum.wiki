@@ -1,3 +1,3 @@
 # `puppet-magnum` Wiki
 
-* [[Testing]]
+* [[TestingMagnumModules]]

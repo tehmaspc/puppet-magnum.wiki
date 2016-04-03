@@ -1,3 +1,3 @@
-Welcome to the puppet-magnum wiki!
+# `puppet-magnum` Wiki
 
-[Testing]
+* [[Testing]]

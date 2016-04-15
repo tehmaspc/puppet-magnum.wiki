@@ -4,7 +4,7 @@ puppet-magnum provides the following Puppet testing tools to allow the Puppet mo
 
 The following will describe what each tool provided does and how it can be used within a puppet-magnum managed Puppet module.
 
-### puppet-lint
+## `puppet-lint`
 
 [puppet-lint](http://puppet-lint.com/) allows the Puppet module developer to statically check that the content of their Puppet code conforms to the Puppet style standard. It checks for trailing whitespace, indentation and tabs, and many other Puppet style guidelines as listed [here](http://puppet-lint.com/checks/). With puppet-lint checking for unconformity, it's a lot easier for a team of Puppet developers to adhere to a general style guideline.
 
@@ -24,7 +24,7 @@ If the developer runs the 'lint' task and there is no output - then all the pupp
 
 For more details about puppet-lint, please check the [project website](http://puppet-lint.com/).
 
-### rspec-puppet
+## `rspec-puppet`
 
 [rspec-puppet](http://rspec-puppet.com/) allows the Puppet module developer to write [RSpec](https://relishapp.com/rspec) unit tests for their Puppet code.
 
@@ -82,7 +82,7 @@ As you can see, additional modules - like 'stdlib' - can be added to your Puppet
 
 For more details about rspec-puppet and how to write the actual rspec-puppet tests, please check the [project website](http://rspec-puppet.com/).
 
-### serverspec
+## `serverspec`
 
 [serverspec](http://serverspec.org/) allows the Puppet module developer to write [RSpec](https://relishapp.com/rspec) integration tests for their Puppet code. serverspec integration tests work in conjunction with [vagrant](http://www.vagrantup.com/) and allow a Puppet developer the ability to quickly provision a vagrant virtual box Linux system and then run these tests against this live system.
 
@@ -110,7 +110,7 @@ All serverspec tests should be written in the 'serverspec/spec/MODULE_spec.rb' f
 
 For more details about serverspec and how to write the actual serverspec tests, please check the [project website](http://serverspec.org/).
 
-### vagrant
+## `vagrant`
 
 [vagrant](http://vagrantup.com) allows the Puppet developer to start local VirtualBox instances in their Puppet module project and provision the instance with the Puppet module being tested. vagrant requires a Vagrantfile which specifies how to launch a VirtualBox instance. puppet-magnum sets up the required Vagrantfile with the proper configurations required to start the VirtualBox VM (w/ 'vagrant up') and provision the instance with the module being tested.
 

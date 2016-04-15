@@ -61,8 +61,8 @@ As you can see above there are numerous files underneath the 'spec' subdirectory
 In order to add additional module dependencies into your Puppet module, puppet-magnum provides a .fixtures.yml file which can be modified to add additional Puppet modules to your project. The default .fixtures.yml file will look like the following:
 
     fixtures:
-    # repositories:
-    #   stdlib: 'git://github.com/puppetlabs/puppetlabs-stdlib'
+      repositories:
+        stdlib: 'git://github.com/puppetlabs/puppetlabs-stdlib'
       symlinks:
         ntp/files: '../../../../files'
         ntp/manifests: '../../../../manifests'

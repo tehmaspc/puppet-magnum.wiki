@@ -118,6 +118,8 @@ puppet-magnum also creates a .vagrant_puppet/ directory in your Puppet module pr
 
 During the development of a Puppet module, the Puppet module developer can run 'vagrant provision' to continuously test their Puppet module changes. The developer can login to the VirtualBox instance (w/ 'vagrant ssh') and check the state of their Puppet provisioning.
 
-NOTE: vagrant does NOT implicitly re-provision your VirtualBox instance each time. Only on a new VirtualBox instance creation will VirtualBox automatically run a 'provision' for you. The Puppet module developer should run 'vagrant provision' each time they need to check their latest Puppet code changes.
+NOTE1: In order to provision your VM correctly you must first ensure all dependencies in `.fixtures.yml` are available. Run `rake spec_prep` to download all dependencies in `.fixtures.yml`. 
+
+NOTE2: vagrant does NOT implicitly re-provision your VirtualBox instance each time. Only on a new VirtualBox instance creation will VirtualBox automatically run a 'provision' for you. The Puppet module developer should run 'vagrant provision' each time they need to check their latest Puppet code changes.
 
 For more details about vagrant, please check the [project website](http://www.vagrantup.com/).
